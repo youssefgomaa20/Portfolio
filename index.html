@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>يوسف جمعة — Data Analysis &amp; AI / Machine Learning</title>
+<meta name="description" content="يوسف جمعة، خريج علوم حاسب 2026. Python وSQL وExcel وPower BI ومشاريع في الـ AI والـ Machine Learning.">
+<meta name="theme-color" content="#0b0f14">
+<style>
+  :root{
+    --bg:#0b0f14; --card:#131a23; --card-2:#0f151d; --line:#22303d;
+    --text:#e7eef6; --muted:#98a7b6; --accent:#4cc2ff; --accent-2:#2dd4bf;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;
+    font-size:16px; line-height:1.75;
+    -webkit-text-size-adjust:100%;
+  }
+  .wrap{max-width:880px; margin:0 auto; padding:28px 20px 56px}
+  a{color:var(--accent); text-decoration:none}
+  a:hover{text-decoration:underline}
+  .ltr{direction:ltr; unicode-bidi:isolate; display:inline-block}
+
+  header.hero{
+    background:linear-gradient(160deg,#101a25 0%,#0d131b 60%,#0b0f14 100%);
+    border:1px solid var(--line); border-radius:18px; padding:26px 22px; margin-bottom:30px;
+  }
+  .mono{
+    width:52px; height:52px; border-radius:14px; display:flex; align-items:center; justify-content:center;
+    background:linear-gradient(140deg,var(--accent),var(--accent-2)); color:#06131c;
+    font-weight:800; letter-spacing:.5px; margin-bottom:14px;
+  }
+  h1{font-size:clamp(1.5rem,5.6vw,2rem); line-height:1.3; margin:0 0 6px; letter-spacing:-.2px}
+  .role{color:var(--accent-2); font-weight:700; margin:0 0 12px; font-size:1rem}
+  .lead{color:var(--muted); margin:0 0 16px}
+  ul.chips{list-style:none; display:flex; flex-wrap:wrap; gap:8px; padding:0; margin:0 0 18px}
+  ul.chips li{
+    border:1px solid var(--line); background:var(--card-2); color:#c9d6e2;
+    padding:4px 11px; border-radius:999px; font-size:.86rem;
+  }
+  .cta{display:flex; flex-wrap:wrap; gap:10px}
+  .btn{
+    display:inline-block; padding:10px 18px; border-radius:11px; font-weight:700; font-size:.95rem;
+    background:var(--accent); color:#06131c; border:1px solid var(--accent);
+  }
+  .btn:hover{text-decoration:none; filter:brightness(1.07)}
+  .btn.ghost{background:transparent; color:var(--text); border-color:var(--line)}
+  .btn.ghost:hover{border-color:var(--accent); color:var(--accent)}
+
+  section{margin-bottom:34px}
+  h2{
+    font-size:1.05rem; letter-spacing:.4px; margin:0 0 14px; padding-bottom:8px;
+    border-bottom:1px solid var(--line); color:#fff;
+  }
+  h2 span{color:var(--accent); font-weight:800; margin-inline-end:8px}
+  p{margin:0 0 12px}
+  .muted{color:var(--muted)}
+
+  .grid{display:grid; gap:14px}
+  @media(min-width:700px){ .grid.two{grid-template-columns:1fr 1fr} }
+  .card{
+    background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px 16px 14px;
+  }
+  .card h3{margin:0 0 6px; font-size:1rem; color:#fff}
+  .card p{margin:0 0 10px; color:var(--muted); font-size:.94rem}
+  .tags{display:flex; flex-wrap:wrap; gap:6px; margin:0 0 10px; padding:0; list-style:none}
+  .tags li{
+    font-size:.76rem; color:#9fe0ff; background:rgba(76,194,255,.09);
+    border:1px solid rgba(76,194,255,.22); border-radius:6px; padding:1px 8px;
+  }
+  .card .links{display:flex; flex-wrap:wrap; gap:14px; font-size:.9rem; font-weight:600}
+
+  .entry{margin-bottom:18px}
+  .entry:last-child{margin-bottom:0}
+  .entry .top{display:flex; flex-wrap:wrap; justify-content:space-between; gap:4px 14px; align-items:baseline}
+  .entry .title{font-weight:700; color:#fff}
+  .entry .when{color:var(--muted); font-size:.86rem; white-space:nowrap}
+  .entry .sub{color:#b9c7d4; font-size:.9rem; font-style:italic}
+  .entry ul{margin:6px 0 0; padding-inline-start:20px; color:var(--muted)}
+  .entry li{margin-bottom:3px}
+
+  dl.skills{margin:0; display:grid; gap:10px}
+  dl.skills div{background:var(--card-2); border:1px solid var(--line); border-radius:11px; padding:10px 14px}
+  dl.skills dt{color:var(--accent-2); font-weight:700; font-size:.86rem; margin-bottom:2px}
+  dl.skills dd{margin:0; color:#cfdbe7; font-size:.94rem}
+
+  .contact{display:grid; gap:10px}
+  @media(min-width:620px){ .contact{grid-template-columns:1fr 1fr} }
+  .contact a{
+    display:flex; align-items:center; gap:10px; background:var(--card); border:1px solid var(--line);
+    border-radius:12px; padding:12px 14px; color:var(--text); font-weight:600; font-size:.94rem;
+  }
+  .contact a:hover{border-color:var(--accent); text-decoration:none}
+  .contact a span.k{color:var(--muted); font-weight:500; font-size:.8rem; display:block}
+  footer{color:#6f8090; font-size:.82rem; text-align:center; margin-top:36px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="mono">YG</div>
+    <h1>يوسف جمعة حسن محمد</h1>
+    <p class="role">خريج علوم حاسب 2026 &middot; <span class="ltr">Data Analysis &amp; AI / Machine Learning</span></p>
+    <p class="lead">
+      بشتغل بـ <span class="ltr">Python</span> و<span class="ltr">SQL</span> و<span class="ltr">Excel</span> و<span class="ltr">Power BI</span>،
+      ومعايا سنة شغل فعلي في إدخال وتنظيف والتحقق من بيانات شركة. وبنيت مشاريع <span class="ltr">AI</span>،
+      منها منصة إرشاد مهني بتحلل الـ <span class="ltr">CV</span>، وموديل كشف مشاعر في الوقت الحقيقي.
+    </p>
+    <ul class="chips">
+      <li>الجيزة، مصر</li>
+      <li>متاح فورًا</li>
+      <li>عربي (لغة أم) · <span class="ltr">English (B1)</span></li>
+    </ul>
+    <div class="cta">
+      <a class="btn" href="#projects">شوف المشاريع</a>
+      <a class="btn ghost" href="Youssef_Gomaa_CV.pdf">تحميل الـ CV</a>
+    </div>
+  </header>
+
+  <section id="projects">
+    <h2><span>01</span>المشاريع</h2>
+    <div class="grid two">
+
+      <article class="card">
+        <h3><span class="ltr">PathFinder-AI</span> — منصة إرشاد مهني بالـ AI</h3>
+        <p>بتولّد مسارات تعلم مخصصة، وتقارن بين المسارات الوظيفية، وتحلل الـ <span class="ltr">CV</span>، وتساعد المستخدم ياخد قرار مهني مبني على بيانات.</p>
+        <ul class="tags"><li>TypeScript</li><li>AI</li></ul>
+        <div class="links"><a href="https://github.com/youssefgomaa20/PathFinder-AI">الكود على GitHub</a></div>
+      </article>
+
+      <article class="card">
+        <h3>نظام كشف المشاعر <span class="ltr">(Emotion Detection)</span></h3>
+        <p>موديل بيكشف المشاعر من الوجه في الوقت الحقيقي، بيصنّف المشاعر من تغذية فيديو مباشرة.</p>
+        <ul class="tags"><li>Python</li><li>Computer Vision</li></ul>
+      </article>
+
+      <article class="card">
+        <h3>نظام التعرف على الوجوه <span class="ltr">(Face Recognition)</span></h3>
+        <p>تحقق من الهوية في الوقت الحقيقي باستخدام <span class="ltr">Python</span> و<span class="ltr">OpenCV</span>.</p>
+        <ul class="tags"><li>Python</li><li>OpenCV</li></ul>
+      </article>
+
+      <article class="card">
+        <h3>تحليل إعلانات وظائف لينكدإن بالـ <span class="ltr">ML</span></h3>
+        <p>بناء وتقييم موديلات تعلم آلي على داتاسِت إعلانات وظائف <span class="ltr">LinkedIn</span> لاستخراج اتجاهات التوظيف والمتطلبات.</p>
+        <ul class="tags"><li>Python</li><li>scikit-learn</li><li>Jupyter</li></ul>
+      </article>
+
+      <article class="card">
+        <h3>مشاريع ويب</h3>
+        <p>صفحات ومشاريع صغيرة بـ <span class="ltr">HTML</span> و<span class="ltr">CSS</span> و<span class="ltr">JavaScript</span>:</p>
+        <div class="links">
+          <a href="https://youssefgomaa20.github.io/Restaurant/">صفحة مطعم</a>
+          <a href="https://youssefgomaa20.github.io/Calculator/">آلة حاسبة</a>
+          <a href="https://youssefgomaa20.github.io/Shoes/">صفحة متجر</a>
+          <a href="https://youssefgomaa20.github.io/Nerhadou-FC-Club/">موقع نادي <span class="ltr">Nerhadou FC</span></a>
+          <a href="https://youssefgomaa20.github.io/Currency-Converter/">محوّل عملات</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2><span>02</span>المهارات</h2>
+    <dl class="skills">
+      <div><dt>البرمجة</dt><dd>Python · SQL · JavaScript · TypeScript · HTML · CSS</dd></div>
+      <div><dt>البيانات و <span class="ltr">BI</span></dt><dd>Excel · Power BI · Jupyter Notebook · Kaggle</dd></div>
+      <div><dt>أدوات</dt><dd>Git · GitHub · VS Code · Odoo</dd></div>
+      <div><dt>أخرى</dt><dd>أساسيات <span class="ltr">CCNA</span> · <span class="ltr">Cisco Packet Tracer</span> · Word و PowerPoint</dd></div>
+    </dl>
+  </section>
+
+  <section id="experience">
+    <h2><span>03</span>الخبرة والتعليم</h2>
+
+    <div class="entry">
+      <div class="top">
+        <span class="title">متدرب تعلم آلي — <span class="ltr">CodeAlpha</span> (عن بُعد)</span>
+        <span class="when"><span class="ltr">Nov 2026</span></span>
+      </div>
+      <ul>
+        <li>اتاخترت لتدريب افتراضي لمدة شهر (1–30 نوفمبر 2026)، واشتغلت على مهام ومشاريع تعلم الآلي العملية المطلوبة.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="top">
+        <span class="title">أخصائي إدخال بيانات — <span class="ltr">Nerhadou International</span></span>
+        <span class="when"><span class="ltr">Dec 2024 – Feb 2026</span></span>
+      </div>
+      <ul>
+        <li>إدخال والتحقق من كميات كبيرة من بيانات الشركة والحفاظ عليها، مع تركيز على الدقة والاتساق.</li>
+        <li>تنظيم وهيكلة الداتاسِتس، وبناء فحوصات بـ <span class="ltr">Excel</span> و<span class="ltr">SQL</span> للحفاظ على اتساق السجلات.</li>
+        <li>دعم سير عمل التقارير بين الفرق.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="top">
+        <span class="title">بكالوريوس علوم الحاسب</span>
+        <span class="when"><span class="ltr">2022 – 2026</span> · التقدير: جيد</span>
+      </div>
+      <div class="sub">المعهد العالي لعلوم الحاسب، معهد الثقافة والعلوم (مدينة الثقافة والعلوم)، 6 أكتوبر</div>
+    </div>
+  </section>
+
+  <section id="training">
+    <h2><span>04</span>التدريب</h2>
+    <div class="entry">
+      <div class="top">
+        <span class="title">مبادرة رواد مصر الرقمية <span class="ltr">(DEPI)</span> — مسار <span class="ltr">Data Science &amp; Machine Learning</span></span>
+        <span class="when">حضوري</span>
+      </div>
+    </div>
+    <div class="entry">
+      <div class="top">
+        <span class="title">مبادرة رواد مصر الرقمية <span class="ltr">(DEPI)</span> — مسار <span class="ltr">Business English</span>، الدفعة الرابعة، بالتعاون مع <span class="ltr">Berlitz</span></span>
+        <span class="when"><span class="ltr">Nov 2025 – Jul 2026</span></span>
+      </div>
+    </div>
+    <div class="entry">
+      <div class="top">
+        <span class="title"><span class="ltr">SkillEra</span> — منحة <span class="ltr">Advanced Data Analysis</span></span>
+        <span class="when"><span class="ltr">Jul 2026</span></span>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2><span>05</span>تواصل</h2>
+    <div class="contact">
+      <a href="mailto:yousefgomaa780@gmail.com">
+        <span>✉</span><span><span class="k">الإيميل</span><span class="ltr">yousefgomaa780@gmail.com</span></span>
+      </a>
+      <a href="https://www.linkedin.com/in/youssef-gomaa11/">
+        <span>in</span><span><span class="k">لينكدإن</span><span class="ltr">/in/youssef-gomaa11</span></span>
+      </a>
+      <a href="https://github.com/youssefgomaa20">
+        <span>&lt;/&gt;</span><span><span class="k">GitHub</span><span class="ltr">@youssefgomaa20</span></span>
+      </a>
+      <a href="Youssef_Gomaa_CV.pdf">
+        <span>↓</span><span><span class="k">السيرة الذاتية</span>تحميل الـ <span class="ltr">CV (PDF)</span></span>
+      </a>
+    </div>
+  </section>
+
+  <footer>© <span id="y">2026</span> يوسف جمعة حسن محمد</footer>
+</div>
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
