@@ -219,7 +219,8 @@
     background:rgba(10,12,16,.6); font-weight:600; font-size:.85rem; min-width:0; overflow-wrap:anywhere;
     transition:transform .3s var(--ease), border-color .3s, background .3s}
   .ccard > span:last-child{min-width:0}
-  .ccard.email{font-size:.79rem; letter-spacing:-.15px}
+  .ccard.email{flex-direction:column; align-items:flex-start; gap:9px}
+  .ccard.email .ico{margin-bottom:2px}
   .ccard:hover{transform:translateY(-3px); border-color:var(--blue); background:rgba(77,163,255,.06)}
   .ccard small{display:block; font-weight:500; font-size:.72rem; color:var(--dim); letter-spacing:.06em}
   .ccard .ico{width:34px; height:34px; border-radius:10px; display:grid; place-items:center; flex:none;
@@ -695,4 +696,4 @@
 })();
 </script>
 </body>
-  </html>
+               </html>
