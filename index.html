@@ -254,10 +254,10 @@
   .hero-grid{position:relative; z-index:1}
 
   /* ---------- flagship card ---------- */
-  .lead{position:relative; margin:0 0 26px; border:1px solid rgba(255,180,87,.24); border-radius:26px; overflow:hidden;
+  .flagship{position:relative; margin:0 0 26px; border:1px solid rgba(255,180,87,.24); border-radius:26px; overflow:hidden;
     background:linear-gradient(180deg,rgba(31,39,51,.97),rgba(16,21,28,.97));
     box-shadow:0 50px 110px -70px #000, inset 0 1px 0 rgba(255,255,255,.06)}
-  .lead::after{content:""; position:absolute; inset:0; pointer-events:none;
+  .flagship::after{content:""; position:absolute; inset:0; pointer-events:none;
     background:radial-gradient(760px 340px at 10% -12%,rgba(255,180,87,.18),transparent 62%),
                radial-gradient(660px 340px at 94% 112%,rgba(79,216,242,.16),transparent 64%)}
   .lead-inner{position:relative; z-index:1; padding:clamp(22px,3.6vw,40px)}
@@ -265,8 +265,8 @@
   .lead-kicker{display:inline-flex; align-items:center; gap:9px; font-size:.7rem; letter-spacing:.2em; text-transform:uppercase;
     color:var(--amber); margin:0 0 14px; font-weight:700}
   .lead-kicker::before{content:""; width:7px; height:7px; border-radius:50%; background:var(--amber); box-shadow:0 0 14px var(--amber)}
-  .lead h3{font-size:clamp(1.55rem,3.2vw,2.15rem); display:flex; flex-wrap:wrap; align-items:baseline; gap:6px 14px}
-  .lead h3 .sub{font-size:.56em; font-weight:600; color:var(--muted); letter-spacing:0}
+  .flagship h3{font-size:clamp(1.55rem,3.2vw,2.15rem); display:flex; flex-wrap:wrap; align-items:baseline; gap:6px 14px}
+  .flagship h3 .sub{font-size:.56em; font-weight:600; color:var(--muted); letter-spacing:0}
   .lead-copy{color:var(--muted); margin:16px 0 0; max-width:66ch; font-size:.96rem}
   .lead-meta{list-style:none; padding:0; margin:6px 0 0; display:flex; flex-wrap:wrap; gap:7px}
   .lead-meta li{font-size:.72rem; letter-spacing:.05em; padding:5px 10px; border-radius:7px; color:#ffe0c2;
@@ -377,7 +377,7 @@
       <h2 class="sec reveal">Projects, with the code and the live page</h2>
       <p class="sec-sub reveal">The flagship system first, then six smaller builds you can open right now. Every card links to the code, and to a live page where one exists.</p>
 
-      <article class="lead reveal" id="friday-erp">
+      <article class="flagship reveal" id="friday-erp">
         <div class="lead-inner">
           <div class="lead-top">
             <div>
@@ -882,7 +882,7 @@
     });
     el.addEventListener("pointerleave", function () { el.style.transform = ""; });
   });
-  document.querySelectorAll(".card, .lead").forEach(function (card) {
+  document.querySelectorAll(".card, .flagship").forEach(function (card) {
     if (!fine) return;
     card.addEventListener("pointermove", function (e) {
       var r = card.getBoundingClientRect();
@@ -931,4 +931,4 @@
 })();
 </script>
 </body>
-</html>
+  </html>
