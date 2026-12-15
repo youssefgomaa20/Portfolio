@@ -273,7 +273,7 @@
     background:rgba(255,180,87,.10); border:1px solid rgba(255,180,87,.28)}
   .lead-shots{display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin:26px 0 0}
   .lead-shots figure{margin:0; border-radius:12px; overflow:hidden; border:1px solid var(--line2); background:#0b0f14; position:relative}
-  .lead-shots img{width:100%; aspect-ratio:16/10; object-fit:cover; object-position:top center; transform:scale(1.01);
+  .lead-shots img{width:100%; height:auto; aspect-ratio:16/10; object-fit:cover; object-position:top center; transform:scale(1.01);
     transition:transform .7s var(--ease)}
   .lead-shots figure:hover img{transform:scale(1.07)}
   .lead-shots figcaption{position:absolute; left:0; right:0; bottom:0; padding:16px 9px 7px; font-size:.65rem; letter-spacing:.07em;
@@ -399,10 +399,10 @@
           </div>
 
           <div class="lead-shots">
-            <figure><img src="https://raw.githubusercontent.com/youssefgomaa20/Friday-ERP/main/screenshots/02-dashboard.png" alt="Friday-ERP dashboard with KPI cards and a sales versus expenses chart" loading="lazy" decoding="async" width="1200" height="750"><figcaption>Dashboard</figcaption></figure>
-            <figure><img src="https://raw.githubusercontent.com/youssefgomaa20/Friday-ERP/main/screenshots/05-quick-sale-pos.png" alt="Friday-ERP point of sale screen with a running cart" loading="lazy" decoding="async" width="1200" height="750"><figcaption>Point of sale</figcaption></figure>
-            <figure><img src="https://raw.githubusercontent.com/youssefgomaa20/Friday-ERP/main/screenshots/04-dashboard-arabic.png" alt="Friday-ERP dashboard in Arabic with right to left layout" loading="lazy" decoding="async" width="1200" height="750"><figcaption>Arabic RTL</figcaption></figure>
-            <figure><img src="https://raw.githubusercontent.com/youssefgomaa20/Friday-ERP/main/screenshots/31-undo-recovery.png" alt="Friday-ERP Undo and Recovery Center listing past operations" loading="lazy" decoding="async" width="1200" height="750"><figcaption>Undo and recovery</figcaption></figure>
+            <figure><img src="https://raw.githubusercontent.com/youssefgomaa20/Friday-ERP/main/screenshots/02-dashboard.png" alt="Friday-ERP dashboard with KPI cards and a sales versus expenses chart" loading="lazy" decoding="async"><figcaption>Dashboard</figcaption></figure>
+            <figure><img src="https://raw.githubusercontent.com/youssefgomaa20/Friday-ERP/main/screenshots/05-quick-sale-pos.png" alt="Friday-ERP point of sale screen with a running cart" loading="lazy" decoding="async"><figcaption>Point of sale</figcaption></figure>
+            <figure><img src="https://raw.githubusercontent.com/youssefgomaa20/Friday-ERP/main/screenshots/04-dashboard-arabic.png" alt="Friday-ERP dashboard in Arabic with right to left layout" loading="lazy" decoding="async"><figcaption>Arabic RTL</figcaption></figure>
+            <figure><img src="https://raw.githubusercontent.com/youssefgomaa20/Friday-ERP/main/screenshots/31-undo-recovery.png" alt="Friday-ERP Undo and Recovery Center listing past operations" loading="lazy" decoding="async"><figcaption>Undo and recovery</figcaption></figure>
           </div>
 
           <div class="lead-feats">
@@ -854,7 +854,7 @@
       entries.forEach(function (en) {
         if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); }
       });
-    }, { threshold: 0.14, rootMargin: "0px 0px -8% 0px" });
+    }, { threshold: 0, rootMargin: "0px 0px -10% 0px" });
     items.forEach(function (el) { io.observe(el); });
   } else {
     items.forEach(function (el) { el.classList.add("in"); });
@@ -931,4 +931,4 @@
 })();
 </script>
 </body>
-  </html>
+                  </html>
